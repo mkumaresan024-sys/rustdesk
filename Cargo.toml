@@ -1,5 +1,5 @@
 [package]
-name = "rustdesk"
+name = "Lime Remote Support"
 version = "1.5.5"
 authors = ["rustdesk <info@rustdesk.com>"]
 edition = "2021"
